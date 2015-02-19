@@ -5,16 +5,16 @@ General development is done in Win7x64, but should be reasonably easy to impleme
 ## General Dependencies ##
 * [Python 2.7](https://www.python.org/download/releases/2.7.7/)
 * [MySQL](http://dev.mysql.com/downloads/mysql/5.1.html) most scripts are DB agnostic, but we dev in mysql
-* [[ODBC|dependencies#ODBC]]
+* [[ODBC|dependencies#odbc]]
 * [EVE SDE](https://www.fuzzwork.co.uk/dump/) MySQL used, but platform should be flexible
 * [R 3.1.1](http://cran.r-project.org/bin/windows/base/old/3.1.1/)
 
 ## Python Module Dependencies ##
 * [pypyODBC](https://code.google.com/p/pypyodbc/)  
-    * NOTE: [[ODBC|dependencies#ODBC]] setup instructions
+    * NOTE: [[ODBC|dependencies#odbc]] setup instructions
 * [pywin](http://sourceforge.net/projects/pywin32/)
 * [rpy2](http://www.lfd.uci.edu/~gohlke/pythonlibs/#rpy2)  
-    * NOTE: [[rpy2|dependencies#RPY2]] has some config issues
+    * NOTE: [[rpy2|dependencies#rpy2]] has some config issues
 * [requests](http://docs.python-requests.org/en/latest/)
 * [Numpy 1.9.0 (for 2.7 x64)](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
 * [Scipy 0.14.0 (for 2.7 x64)](http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy)
@@ -27,9 +27,9 @@ General development is done in Win7x64, but should be reasonably easy to impleme
 * jsonlite
 * RODBC
 
-[[rpy2|dependencies#RPY2]] doesn't play nice with 3.1.2.  Please use 3.1.1 or earlier
+[[rpy2|dependencies#rpy2]] doesn't play nice with 3.1.2.  Please use 3.1.1 or earlier
 
-Install needed R libraries BEFORE trying to use anything that uses [[rpy2|dependencies#RPY2]]
+Install needed R libraries BEFORE trying to use anything that uses [[rpy2|dependencies#rpy2]]
 
 ## Database Setup ##
 Scripts are set up to use a dual-schema method.  Most scripts will have (at least) 2 connections, one connected to the SDE for EVE data lookup, and a second for storing the actual data.  
@@ -47,7 +47,7 @@ All tables should be created by scripts on first runs.  Only schema needs to be 
 * [MySQL Workbench](http://www.mysql.com/products/workbench/)
 * [innodb_file_per_table](https://rtcamp.com/tutorials/mysql/enable-innodb-file-per-table/)
 
-##ODBC##
+## ODBC ##
 ODBC is a DB connector that allows scripts to be DB-agnostic.  Though we develop using MySQL, most of the scripts are flexible enough to use any standard DB system using ODBC as the middle man who handles all the nuance.
 
 #### Windows Setup ####
@@ -64,7 +64,7 @@ TODO - Screenshot goes here
 ##### R CONNECTOR ####
 TODO - Screenshot goes here
 
-##RPY2##
+## RPY2 ##
 rpy is a finicky connector between python and R.  It allows a mostly-painless connection to use R as a plotting engine, but is a royal PITA to set up.  
 
 TODO - debug process goes here

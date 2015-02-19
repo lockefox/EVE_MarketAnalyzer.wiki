@@ -8,3 +8,15 @@ General development is done in Win7x64, but should be reasonably easy to impleme
 * [[ODBC|dependencies#ODBC]]
 * [EVE SDE](https://www.fuzzwork.co.uk/dump/) MySQL used, but platform should be flexible
 * [R 3.1.1](http://cran.r-project.org/bin/windows/base/old/3.1.1/)
+
+## Python Module Dependencies ##
+* [pypyODBC](https://code.google.com/p/pypyodbc/)
+** NOTE: [[ODBC|dependencies#ODBC]] setup instructions
+* [pywin](http://sourceforge.net/projects/pywin32/)
+* [rpy2](http://www.lfd.uci.edu/~gohlke/pythonlibs/#rpy2)
+** NOTE: [[rpy2|dependencies#RPY2]] has some config issues
+* [requests](http://docs.python-requests.org/en/latest/)
+* [Numpy 1.9.0 (for 2.7 x64)](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
+* [Scipy 0.14.0 (for 2.7 x64)](http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy)
+* [Pandas](http://pandas.pydata.org/)
+* [mysqldb](http://mysql-python.sourceforge.net/) for CRON scripts & ARM/pi compatibility (should be deprecated eventually)

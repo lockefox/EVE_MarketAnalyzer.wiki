@@ -47,7 +47,7 @@ All tables should be created by scripts on first runs.  Only schema needs to be 
 * [MySQL Workbench](http://www.mysql.com/products/workbench/)
 * [innodb_file_per_table](https://rtcamp.com/tutorials/mysql/enable-innodb-file-per-table/)
 
-## ODBC ##
+##ODBC##
 ODBC is a DB connector that allows scripts to be DB-agnostic.  Though we develop using MySQL, most of the scripts are flexible enough to use any standard DB system using ODBC as the middle man who handles all the nuance.
 
 #### Windows Setup ####
@@ -64,7 +64,7 @@ TODO - Screenshot goes here
 ##### R CONNECTOR ####
 TODO - Screenshot goes here
 
-## RPY2 ##
+##RPY2##
 rpy is a finicky connector between python and R.  It allows a mostly-painless connection to use R as a plotting engine, but is a royal PITA to set up.  
 
 TODO - debug process goes here

@@ -27,7 +27,7 @@ General development is done in Win7x64, but should be reasonably easy to impleme
 * jsonlite
 * RODBC
 
-[[RPY2|dependencies#RPY2]] doesn't play nice with 3.1.2.  Please use 3.1.1 or earlier
+[[rpy2|dependencies#RPY2]] doesn't play nice with 3.1.2.  Please use 3.1.1 or earlier
 
 ## Database Setup ##
 Scripts are set up to use a dual-schema method.  Most scripts will have (at least) 2 connections, one connected to the SDE for EVE data lookup, and a second for storing the actual data.  

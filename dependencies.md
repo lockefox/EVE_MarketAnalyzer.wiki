@@ -59,10 +59,12 @@ ODBC is a DB connector that allows scripts to be DB-agnostic.  Though we develop
 TODO
 
 #### Default ODBC Connectors ####
+![](http://i.imgur.com/8X9q8Pw.png)
+![](http://i.imgur.com/whl7vez.png)
 ##### GENERAL CONNECTOR #####
-TODO - Screenshot goes here
+![](http://i.imgur.com/Cs4Fy9G.png)
 ##### R CONNECTOR ####
-TODO - Screenshot goes here
+![](http://i.imgur.com/xJiuIUz.png)
 
 ## RPY2 ##
 rpy is a finicky connector between python and R.  It allows a mostly-painless connection to use R as a plotting engine, but is a royal PITA to set up.  

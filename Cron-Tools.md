@@ -31,7 +31,7 @@ Module dependencies:
 * `--optimize_table` [TODO] executes an "optimize table" command on the table
 
 ### Dependencies ###
-* `[query_allScrapedItems.mysql](https://github.com/lockefox/EVE_MarketAnalyzer/blob/master/SQL/query_allScrapedItems.mysql)` can be tuned with `evecentral_query` in `init.ini`
+* [query_allScrapedItems.mysql](https://github.com/lockefox/EVE_MarketAnalyzer/blob/master/SQL/query_allScrapedItems.mysql) can be tuned with `evecentral_query` in `init.ini`
 
 ### Tables ###
 * [snapshot_evecentral](https://github.com/lockefox/EVE_MarketAnalyzer/blob/master/SQL/snapshot_evecentral.mysql)

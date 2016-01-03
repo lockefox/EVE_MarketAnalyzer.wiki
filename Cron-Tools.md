@@ -10,6 +10,16 @@ To get the SQL connection started.  Please copy `init.ini` to `init_local.ini` (
     db_pw =  
     db_port =  
 
+Additionally, cron scripts include [critical-failure emails](http://stackoverflow.com/questions/10147455/how-to-send-an-email-with-gmail-as-provider-using-python).  Fill out the following to be alerted:
+
+    [LOGGING]  
+    ;NOTE: DO NOT COMMIT ACCOUNT SECRETS.  USE init_local.ini for secret info  
+    email_source =   
+    email_recipients =   
+    email_username =   
+    email_secret =   
+    email_server =   
+    email_port =   
 All cron utilities assume a connection-per-table.  
 
 Module dependencies:

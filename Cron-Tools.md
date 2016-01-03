@@ -2,6 +2,7 @@
 Cron utilities use `MySQLdb` rather than `pypyodbc`.  This is because of ARM/MySQL compatibility.
 
 To get the SQL connection started.  Please copy `init.ini` to `init_local.ini` (untracked) and fill out the following sections to match your sql config.
+
     [GLOBALS]  
     db_schema =  
     db_host =  
@@ -29,3 +30,7 @@ Module dependencies:
 
 #### Tables ####
 * [snapshot_evecentral](https://github.com/lockefox/EVE_MarketAnalyzer/blob/master/SQL/snapshot_evecentral.mysql)
+
+#### Notes ####
+* expect 20GB/locationID/year for 1hr price resolution
+* Be sure to fill out `[LOGGING]` in `init_local.ini` for [email alerts](http://stackoverflow.com/questions/10147455/how-to-send-an-email-with-gmail-as-provider-using-python) of critical errors **DO NOT COMMIT SECRETS** 

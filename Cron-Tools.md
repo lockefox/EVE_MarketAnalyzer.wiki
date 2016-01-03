@@ -3,11 +3,11 @@ Cron utilities use `MySQLdb` rather than `pypyodbc`.  This is because of ARM/MyS
 
 To get the SQL connection started.  Please copy `init.ini` to `init_local.ini` (untracked) and fill out the following sections to match your sql config.
     [GLOBALS]  
-    db_schema =  `
-    db_host =  `
-    db_user =  `
-    db_pw =  `
-    db_port =  `
+    db_schema =  
+    db_host =  
+    db_user =  
+    db_pw =  
+    db_port =  
 
 All cron utilities assume a connection-per-table.  
 

@@ -20,7 +20,7 @@ Module dependencies:
 ## cron_evecentral ##
 
 #### Args: ####
-* `--locatioonid=` default=Jita, used to set which system to take prices from.  Script can translate locationID from region/system/station
+* `--locationid=` default=Jita, used to set which system to take prices from.  Script can translate locationID from region/system/station
 * `--debug` used to turn on debug printing
 * `--table_override=` used to override table location.  Will need table already configured
 * `--optimize_table` [TODO] executes an "optimize table" command on the table

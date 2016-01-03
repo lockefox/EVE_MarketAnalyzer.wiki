@@ -34,3 +34,21 @@ Module dependencies:
 #### Notes ####
 * expect 20GB/locationID/year for 1hr price resolution
 * Be sure to fill out `[LOGGING]` in `init_local.ini` for [email alerts](http://stackoverflow.com/questions/10147455/how-to-send-an-email-with-gmail-as-provider-using-python) of critical errors **DO NOT COMMIT SECRETS** 
+
+## cron_zkb ##
+
+#### Args ####
+* `--debug` turn on debug prints
+
+#### Dependencies ####
+NONE
+
+#### Tables ####
+* [kill_crestinfo](https://github.com/lockefox/EVE_MarketAnalyzer/blob/master/SQL/kill_crestinfo.mysql) tracks killID/CRESThashes
+* [kill_fits](https://github.com/lockefox/EVE_MarketAnalyzer/blob/master/SQL/kill_fits.mysql) tracks fits for kills
+* [kill_locations](https://github.com/lockefox/EVE_MarketAnalyzer/blob/master/SQL/kill_location.mysql) tracks xyz locations (after Parallax/BIAB)
+* [kill_losses](https://github.com/lockefox/EVE_MarketAnalyzer/blob/master/SQL/kill_losses.mysql) summary table, tracks losses
+* [kill_participants](https://github.com/lockefox/EVE_MarketAnalyzer/blob/master/SQL/kill_participants.mysql) tracks all killers/losers
+
+#### Notes ####
+Needs to run on a short-cron (~15mins).  Runs off [redisq endpoint](redisq.zkillboard.com) which churns out the latest kills uploaded to zkb.  Script is smart enough to avoid collisions, but **MUST RUN ON LINUX** for PID locking.

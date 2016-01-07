@@ -18,7 +18,7 @@ General development is done in Win7x64, but should be reasonably easy to impleme
 * [requests](http://docs.python-requests.org/en/latest/)
 * [Numpy 1.9.0 (for 2.7 x64)](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
 * [Scipy 0.14.0 (for 2.7 x64)](http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy)
-* [Pandas](http://pandas.pydata.org/) 0.15.1 (for 2.7 x64)
+* [Pandas 0.15.1 (for 2.7 x64)](https://pypi.python.org/pypi/pandas/0.15.1/#downloads)
 * [mysqldb](http://mysql-python.sourceforge.net/) for CRON scripts & ARM/pi compatibility (should be deprecated eventually)
 
 ## R Dependencies ##

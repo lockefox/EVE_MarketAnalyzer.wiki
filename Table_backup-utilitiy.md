@@ -1,6 +1,8 @@
 ## Introduction ##
 `table_backup.py` is a script to help synchronize tables between hosts.  Where masters can be backed up, prod versions can be automated, and dev versions distributed.  
 
+Script is designed to be run as CLI and cron.  
+
 ### Setup ###
 `table_backup.py` relies entirely on [[ODBC connections|dependencies#odbc]].  [[ODBC connections|dependencies#odbc]] will need to be defined for every table connection.  Also, all [[ODBC connections|dependencies#odbc]] need to have their schemas explicitly defined.  
 

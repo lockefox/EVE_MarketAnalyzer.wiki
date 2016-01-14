@@ -4,6 +4,12 @@
 ### Setup ###
 `table_backup.py` relies entirely on [[ODBC connections|dependencies#odbc]].  [[ODBC connections|dependencies#odbc]] will need to be defined for every table connection.  Also, all [[ODBC connections|dependencies#odbc]] need to have their schemas explicitly defined.  
 
+Also, please note that SQL create statements are not 100% portable.  Custom versions will need to be written for platform.  Otherwise, all other query logic should be platform agnostic (only tested on MySQL/SQLite).
+
+EG:
+* MySQL: [snapshot_evecentral.mysql](https://github.com/lockefox/EVE_MarketAnalyzer/blob/master/SQL/snapshot_evecentral.mysql)
+* SQLite: [snapshot_evecentral.sqlite](https://github.com/lockefox/EVE_MarketAnalyzer/blob/master/SQL/snapshot_evecentral.sqlite)
+
 ## Configurations ##
     "prod_export": {    #--config=
         "export_import":"export",    #mode (IMPORT not supported yet)

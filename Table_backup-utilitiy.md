@@ -10,6 +10,15 @@ EG:
 * MySQL: [snapshot_evecentral.mysql](https://github.com/lockefox/EVE_MarketAnalyzer/blob/master/SQL/snapshot_evecentral.mysql)
 * SQLite: [snapshot_evecentral.sqlite](https://github.com/lockefox/EVE_MarketAnalyzer/blob/master/SQL/snapshot_evecentral.sqlite)
 
+### Arguments ###
+* `--config=`: a config name defined in [archive_config.json](https://github.com/lockefox/EVE_MarketAnalyzer/blob/master/utility_scripts/archive_config.json)
+* `--debug`: enable debug printing.  Useful for validating read/write tables configured correctly.  Also asks for user input before executing read/delete commands
+
+### ini configs ###
+* `default_run_arg`: default `--config=` name
+* `erase_delay`: seconds available to cancel an erase command before executing
+* `write_mod`: how many records will be written at once.  Used to help break up commits and make it easier for debug
+
 ## Configurations ##
     "prod_export": {    #--config=
         "export_import":"export",    #mode (IMPORT not supported yet)

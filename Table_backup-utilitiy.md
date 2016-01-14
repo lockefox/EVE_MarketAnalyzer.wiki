@@ -51,7 +51,7 @@ EG:
 * `ODBC_DSN` = remote ODBC connection
 * `query` = all systems required for [special_zoomin.r](https://gist.github.com/lockefox/46efaaf77bb4eb253132)
 
-### Backup Remote to SQLite Archive ###
+### Backup Remote to Local SQLite Archive ###
     "datasci_backup":{
         "export_import":"export",
         "tables_to_run": {

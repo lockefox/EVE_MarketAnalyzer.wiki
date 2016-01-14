@@ -1,3 +1,9 @@
+## Introduction ##
+`table_backup.py` is a script to help synchronize tables between hosts.  Where masters can be backed up, prod versions can be automated, and dev versions distributed.  
+
+### Setup ###
+`table_backup.py` relies entirely on [[ODBC connections|dependencies#ODBC]].  [[ODBC connections|dependencies#ODBC]] will need to be defined for every table connection.  Also, all [[ODBC connections|dependencies#ODBC]] need to have their schemas explicitly defined.  
+
 ## Configurations ##
     "prod_export": {    #--config=
         "export_import":"export",    #mode (IMPORT not supported yet)
